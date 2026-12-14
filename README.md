@@ -6,15 +6,8 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/e9e21c12-01fb-4a29-87c2-5e2cc61ca906
-
-## Run Locally
-
-**Prerequisites:**  Node.js
+npm install --legacy-peer-deps
+npx expo start --clear
 
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Download Expo android app
