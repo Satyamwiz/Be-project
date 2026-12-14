@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "RoomScan AI",
+    "slug": "roomscan-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "roomscanai",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "backgroundColor": "#111318",
+    "splash": {
+      "backgroundColor": "#111318",
+      "resizeMode": "contain"
+    },
+    "android": {
+      "package": "com.roomscanai.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#111318"
+      },
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.READ_MEDIA_IMAGES"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.roomscanai.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "RoomScan AI uses the camera to preview rooms during simulated architectural capture.",
+        "NSPhotoLibraryAddUsageDescription": "RoomScan AI saves exported 2D room blueprints to your photo library."
+      }
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow RoomScan AI to access your camera for live room scanning preview."
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow RoomScan AI to save exported 2D blueprint PNGs.",
+          "savePhotosPermission": "Allow RoomScan AI to save exported 2D blueprint PNGs.",
+          "isAccessMediaLocationEnabled": true
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}

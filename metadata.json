@@ -1,0 +1,6 @@
+{
+  "name": "RoomScan AI",
+  "description": "Mobile room scanning, 2D architectural SVG blueprints, interactive 3D room models, and CAD measurement export.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
